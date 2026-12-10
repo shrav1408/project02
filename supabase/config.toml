@@ -1,0 +1,4 @@
+# Supabase configuration for BriefReady
+
+[functions.generate-brief]
+verify_jwt = false
